@@ -1,16 +1,13 @@
-## Hi there 👋
+# ¡hola soy jose miguel!👋
 
-<!--
-**josegarciapm25262-code/josegarciapm25262-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👽 sobre mi 
+- 🔭 actualmente estoy estudiando en el colegio de estudios cientificos y tecnologicos del estado de campeche en plantel pomuch en la esecialidad de programacion.
+- 🌱 estoy aprendiendo a programar en el lenguaje de python y a utilizar la terminal.
 
-Here are some ideas to get you started:
+- ### 🔨🎒 herramientas en mi mochila
+- **sistemas:** Linux mint
+- **control de versiones:** Git y Github
+- **aprendiendo ahora:** Logica de programacion
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+- *"Mi trabajo en una sola linea es deprimente"*
